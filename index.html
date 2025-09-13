@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danashe Holdings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+        }
+        .text-navy { color: #0A1F44; }
+        .bg-navy { background-color: #0A1F44; }
+        .text-emerald { color: #007F5F; }
+        .bg-emerald { background-color: #007F5F; }
+        .text-charcoal { color: #1C1C1C; }
+        .bg-charcoal { background-color: #1C1C1C; }
+        .text-gold { color: #C5A017; }
+        .bg-silver { background-color: #D9D9D9; }
+        .bg-metallic-gray { background-color: #B0B0B0; }
+        .border-silver { border-color: #D9D9D9; }
+        .gradient-bg {
+            background-image: linear-gradient(135deg, #0A1F44 0%, #1C1C1C 100%);
+        }
+        .gold-border {
+            border: 2px solid #C5A017;
+        }
+    </style>
+</head>
+<body class="bg-white text-charcoal">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <!-- Danashe Holdings Logo (Placeholder) -->
+                <img src="https://placehold.co/50x50/B0B0B0/1C1C1C?text=Logo" alt="Danashe Holdings Logo" class="w-10 h-10">
+                <span class="text-2xl font-bold text-navy">Danashe Holdings</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="text-navy hover:text-emerald transition-colors duration-300">Home</a>
+                <a href="#about" class="text-navy hover:text-emerald transition-colors duration-300">About Us</a>
+                <a href="#businesses" class="text-navy hover:text-emerald transition-colors duration-300">Our Businesses</a>
+                <a href="#values" class="text-navy hover:text-emerald transition-colors duration-300">Core Values</a>
+                <a href="#contact" class="text-navy hover:text-emerald transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="menu-button" class="md:hidden text-navy focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy text-white text-center py-4">
+            <a href="#home" class="block py-2 hover:bg-emerald">Home</a>
+            <a href="#about" class="block py-2 hover:bg-emerald">About Us</a>
+            <a href="#businesses" class="block py-2 hover:bg-emerald">Our Businesses</a>
+            <a href="#values" class="block py-2 hover:bg-emerald">Core Values</a>
+            <a href="#contact" class="block py-2 hover:bg-emerald">Contact</a>
+        </div>
+    </header>
+
+    <main class="text-charcoal">
+        <!-- Home Section -->
+        <section id="home" class="h-screen flex items-center justify-center text-center p-4 bg-navy text-white">
+            <div class="space-y-6 max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight text-white">
+                    <span class="text-gold">Empowering</span> Growth, <br>Forging a <span class="text-emerald">Brighter Future</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
+                    Danashe Holdings is a trusted parent company committed to driving sustainable growth and innovation across diverse industries.
+                </p>
+                <div class="pt-8">
+                    <a href="#businesses" class="inline-block bg-emerald text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-opacity-80 transition-all duration-300 transform hover:scale-105">
+                        Explore Our Businesses
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-navy mb-12">Who We Are</h2>
+                <div class="flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.co/600x400/D9D9D9/1C1C1C?text=Danashe+Office" alt="Danashe Holdings Office" class="rounded-lg shadow-xl w-full h-auto">
+                    </div>
+                    <div class="md:w-1/2 text-lg text-gray-700 space-y-6">
+                        <p>
+                            Danashe Holdings was founded on the principle of building value through strategic investment and operational excellence. Our mission is to acquire, nurture, and grow a portfolio of innovative businesses that create lasting impact. We are more than a holding company; we are partners dedicated to the long-term success of our subsidiaries and stakeholders.
+                        </p>
+                        <p>
+                            Our vision is to be a leader in corporate stewardship, known for our integrity, foresight, and ability to transform potential into performance. We believe in empowering our teams to lead their industries while providing them with the resources and stability to thrive.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Businesses Section -->
+        <section id="businesses" class="py-16 md:py-24 bg-silver">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-navy mb-12">Our Businesses</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                    <!-- Subsidiary 1 Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 border border-gray-200 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <!-- Placeholder Logo for Auxilium Innovations -->
+                            <img src="https://placehold.co/64x64/0A1F44/FFFFFF?text=Auxilium" alt="Auxilium Innovations Logo" class="w-16 h-16 rounded-full">
+                            <h3 class="text-2xl font-bold text-navy">Auxilium Innovations</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            A leader in next-generation technology solutions, Auxilium Innovations provides cutting-edge software and consulting services to help businesses digitize and scale.
+                        </p>
+                        <a href="#" class="inline-block bg-emerald text-white font-semibold py-2 px-6 rounded-full hover:bg-opacity-80 transition-colors duration-300">
+                            Visit Site
+                        </a>
+                    </div>
+                    
+                    <!-- Subsidiary 2 Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 border border-gray-200 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <!-- Placeholder Logo for Borealis Capital -->
+                            <img src="https://placehold.co/64x64/007F5F/FFFFFF?text=Borealis" alt="Borealis Capital Logo" class="w-16 h-16 rounded-full">
+                            <h3 class="text-2xl font-bold text-navy">Borealis Capital</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            Borealis Capital is a financial services firm specializing in strategic investments and asset management, dedicated to building wealth for its clients and partners.
+                        </p>
+                        <a href="#" class="inline-block bg-emerald text-white font-semibold py-2 px-6 rounded-full hover:bg-opacity-80 transition-colors duration-300">
+                            Visit Site
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section id="values" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-navy mb-12">Our Core Values</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <!-- Value 1 -->
+                    <div class="p-6 rounded-lg bg-white shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-navy text-white rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold text-navy mb-2">Integrity</h4>
+                        <p class="text-gray-600">We operate with honesty, transparency, and the highest ethical standards in all our dealings.</p>
+                    </div>
+                    <!-- Value 2 -->
+                    <div class="p-6 rounded-lg bg-white shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-navy text-white rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold text-navy mb-2">Innovation</h4>
+                        <p class="text-gray-600">We embrace forward-thinking strategies to drive growth and create new opportunities for our businesses.</p>
+                    </div>
+                    <!-- Value 3 -->
+                    <div class="p-6 rounded-lg bg-white shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-navy text-white rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-3.15 0-5.75 2.59-5.75 5.75S8.85 19.5 12 19.5s5.75-2.59 5.75-5.75S15.15 8 12 8z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15a.5.5 0 100-1 .5.5 0 000 1z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11V3m0 16v2"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.5 7l-2.73 2.73m-5.64 5.64l-2.73 2.73M6.5 7l2.73 2.73m5.64 5.64l2.73 2.73"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold text-navy mb-2">Sustainability</h4>
+                        <p class="text-gray-600">We are committed to building a business ecosystem that is both profitable and environmentally responsible.</p>
+                    </div>
+                    <!-- Value 4 -->
+                    <div class="p-6 rounded-lg bg-white shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-navy text-white rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10V9a2 2 0 00-2-2m0 0a2 2 0 00-2 2v1m-4 0h16a2 2 0 012 2v6a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a2 2 0 012-2z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-semibold text-navy mb-2">Growth</h4>
+                        <p class="text-gray-600">We continuously seek opportunities to expand our portfolio and create long-term value for our partners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24 bg-silver">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-navy mb-12">Contact Us</h2>
+                <div class="bg-white rounded-lg shadow-xl p-8 md:p-12">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-3 rounded-md border border-gray-300 focus:border-navy focus:ring focus:ring-navy focus:ring-opacity-50 transition-colors duration-300">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-3 rounded-md border border-gray-300 focus:border-navy focus:ring focus:ring-navy focus:ring-opacity-50 transition-colors duration-300">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-3 rounded-md border border-gray-300 focus:border-navy focus:ring focus:ring-navy focus:ring-opacity-50 transition-colors duration-300"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="inline-block bg-navy text-white font-semibold py-3 px-10 rounded-full shadow-lg hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-8">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2024 Danashe Holdings. All Rights Reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="text-gray-300 hover:text-emerald transition-colors duration-300">Privacy Policy</a>
+                <a href="#" class="text-gray-300 hover:text-emerald transition-colors duration-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
